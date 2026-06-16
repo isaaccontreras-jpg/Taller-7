@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="JavaScript/utilidades.js"></script>
+    <script src="JavaScript/consumirapi.js"></script>
+    <meta name="description" content="Menú principal del taller práctico de Api de Rick and Morty en JavaScript">
+    <meta name="author" content="Isaac contreras pacheco">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Rick and Morty API</a>
+        <ul>
+            <li><a href="index.html">Personajes</a></li>
+        </ul>
+    </nav>
+
+    <h1>Explorador Rick and Morty</h1>
+    <p>Listado de personajes consumiendo una API pública</p>
+
+    <div class="buscadores">
+        <input type="text" id="inputBuscar" placeholder="Buscar personaje por nombre..." onkeyup="filtrarPersonajes()">
+        <select id="selectEstado" onchange="filtrarPersonajes()">
+            <option value="">Todos los estados</option>
+            <option value="Alive">Alive</option>
+            <option value="Dead">Dead</option>
+            <option value="unknown">unknown</option>
+        </select>
+        <button onclick="filtrarPersonajes()">Buscar</button>
+    </div>
+
+    <div class="gridContainer" id="divPadre">
+    </div>
+
+    <script>
+        consumirAPI()
+    </script>
+
+</body>
+</html>

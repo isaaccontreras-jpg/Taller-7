@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del personaje</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../JavaScript/utilidades.js"></script>
+    <script src="../JavaScript/consumirapi.js"></script>
+    <meta name="description" content="Detalle del personaje de Rick and Morty">
+    <meta name="author" content="Isaac contreras pacheco">
+</head>
+<body>
+
+    <div class="encabezadoDetalle">
+        <h1>Detalle del personaje</h1>
+        <p>Información completa obtenida desde la API</p>
+        <a href="../index.html" class="btnVolver">Volver al inicio</a>
+    </div>
+
+    <div id="divDetalle"></div>
+
+    <div id="divEpisodios"></div>
+
+    <script>
+        rutaPersonaje = 'personaje.html'
+
+        var parametros = new URLSearchParams(window.location.search)
+        var idPersonaje = parametros.get('id')
+        consumirAPIPersonaje(idPersonaje)
+    </script>
+
+</body>
+</html>
